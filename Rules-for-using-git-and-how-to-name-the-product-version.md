@@ -107,7 +107,7 @@ Cách đơn giản để tránh lỗi này là apply `.gitignore` sớm ngay t�
 * [https://medium.com/dev-genius/git-101-everything-you-need-to-know-to-get-started-with-version-control-327e2a47af7b](https://medium.com/dev-genius/git-101-everything-you-need-to-know-to-get-started-with-version-control-327e2a47af7b)
 
 ***
-## Powered by
+## Thanks to
 
 [![DS112](https://i.imgur.com/iXgnqXG.png)](https://github.com/3Tea)
 
