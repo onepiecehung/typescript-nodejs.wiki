@@ -1,12 +1,17 @@
 # Rules of naming variables
 ### English below
+<div style="text-align:center">
+<img width="100%" src="https://i.imgur.com/IEeu7tX.jpg">
+</div>
 
 <img align="right" src="https://i.imgur.com/lWIfIfZ.png">
 
 
 Trong lập trình quy chuẩn đầu tiên cần đưa ra là quy chuẩn cho việc đặt tên. 
 
-Có hàng tỉ thứ cần đặt tên trong lập trình, nói chơi vậy thôi chứ phân loại ra khoảng hơn chục thôi à, ví dụ như tên Class, tên biến, tên phương thức, tên thuộc tính… 
+Có hàng tỉ thứ cần đặt tên trong lập trình, nói chơi vậy thôi chứ phân loại ra khoảng hơn chục thôi à 
+
+> Ví dụ như tên Class, tên biến, tên phương thức, tên thuộc tính… 
 
 Có 3 chuẩn để đặt tên là underscore, camelCase và PascalCase.
 
