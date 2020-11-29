@@ -10,4 +10,8 @@
 ### Font-name: FiraCode [Download](https://github.com/tonsky/FiraCode)
 ### Tab-size: 4
 
+## Powered by
+
+[![DS112](https://i.imgur.com/iXgnqXG.png)](https://github.com/3Tea)
+
 
