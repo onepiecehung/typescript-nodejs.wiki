@@ -1,5 +1,7 @@
 # [Read in English](https://nvie.com/posts/a-successful-git-branching-model/) 
+## Powered by
 
+[![DS112](https://i.imgur.com/iXgnqXG.png)](https://github.com/3Tea)
 
 ***
 
