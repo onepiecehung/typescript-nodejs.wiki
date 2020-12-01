@@ -18,8 +18,8 @@
 <img width="100%" src="https://i.imgur.com/7IbtABI.png">
 </div>
 
-<div style="text-align:right">
-<img align="right" src="https://i.imgur.com/r3DqZ8L.png">
+<div style="text-align:center">
+<img width="100%" src="https://i.imgur.com/r3DqZ8L.png">
 </div>
 
 * Hệ thống gateway phải đáp ứng 100000 req/s.
