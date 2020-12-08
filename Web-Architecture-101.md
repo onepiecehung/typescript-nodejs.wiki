@@ -1,4 +1,4 @@
-# Web Architecture
+# Web Architecture 101
 
 <div style="text-align:center">
 <img width="100%" src="https://i.imgur.com/Z7fFPRb.png">
