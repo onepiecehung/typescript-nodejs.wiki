@@ -1,6 +1,8 @@
 Welcome to our wiki!
 
-1. [Node.js Best Practices](https://github.com/goldbergyoni/nodebestpractices)
+Hi, all below is our personal recommendation, please read it if you have free time
+
+1. [Node.js Best Practices](https://github.com/goldbergyoni/nodebestpractices) 
 
 2. [Clean code](https://github.com/onepiecehung/typescript-nodejs/wiki/Clean-code)
 
