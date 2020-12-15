@@ -13,3 +13,11 @@ Hi, all below is our personal recommendation, please read it if you have free ti
 5. [The Gateway & Authentication Problem](https://github.com/onepiecehung/typescript-nodejs/wiki/The-Gateway-&-Authentication-Problem)
 
 6. [Web Architecture 101](https://github.com/onepiecehung/typescript-nodejs/wiki/Web-Architecture-101)
+
+7. [System design primer](https://github.com/donnemartin/system-design-primer), refer [[6](https://github.com/onepiecehung/typescript-nodejs/wiki/Web-Architecture-101)]
+
+8. [Public apis](https://github.com/public-apis/public-apis)
+
+9. [Developer roadmap](https://github.com/kamranahmedse/developer-roadmap)
+
+10. [JavaScript Algorithms and Data Structures](https://github.com/trekhleb/javascript-algorithms)
