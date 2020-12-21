@@ -1,0 +1,1 @@
+1. [The difference between “require(x)” and “import x”](https://stackoverflow.com/questions/46677752/the-difference-between-requirex-and-import-x#:~:text=The%20major%20difference%20between%20require,from%20ES6%2C%20won't.&text=js'%20notes%2C%20import%20won',the%20path%20of%20the%20module.)
