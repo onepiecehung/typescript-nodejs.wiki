@@ -35,3 +35,5 @@ Hi, all below is our personal recommendation, please read it if you have free ti
 * 12.4. [Design Patterns JS](https://github.com/fbeline/design-patterns-JS)
 
 * 12.5. [Design Patterns in TypeScript by torokmark](https://github.com/torokmark/design_patterns_in_typescript)
+
+13. [Lotus developer [VN]](https://lotus.vn/portal/developer.html)
