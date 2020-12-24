@@ -24,4 +24,14 @@ Hi, all below is our personal recommendation, please read it if you have free ti
 
 11. [The three differences between require and import in Node.js](https://medium.com/@pencilflip/the-three-differences-between-require-and-import-in-node-js-f54f78f5936f)
 
-12. [Design Patterns: Elements of Reusable Object-Oriented Software 1st Edition](https://www.amazon.com/Design-Patterns-Elements-Reusable-Object-Oriented/dp/0201633612)
+12. [Design Patterns: Elements of Reusable Object-Oriented Software 1st Edition](https://www.amazon.com/Design-Patterns-Elements-Reusable-Object-Oriented/dp/0201633612) [Book][]
+
+* 12.1. [Design Patterns in Typescript](https://github.com/gztchan/design-patterns-in-typescript)
+
+* 12.2. [Design Patterns in Javascript ES6](https://github.com/tcorral/Design-Patterns-in-Javascript)
+
+* 12.3. [TypeScript Design Patterns](https://github.com/semlinker/typescript-design-patterns)
+
+* 12.4. [Design Patterns JS](https://github.com/fbeline/design-patterns-JS)
+
+* 12.5. [Design Patterns in TypeScript by torokmark](https://github.com/torokmark/design_patterns_in_typescript)
