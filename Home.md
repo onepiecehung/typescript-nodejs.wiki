@@ -37,3 +37,9 @@ Hi, all below is our personal recommendation, please read it if you have free ti
 * 12.5. [Design Patterns in TypeScript by torokmark](https://github.com/torokmark/design_patterns_in_typescript)
 
 13. [Lotus developer [VN]](https://lotus.vn/portal/developer.html)
+
+14. [Build a Social Network with Java and SQL](https://github.com/speedment/speedment/wiki/Tutorial:-Build-a-Social-Network)
+
+15. [Speedment is a Stream ORM Java Toolkit and Runtime](https://github.com/speedment/speedment)
+
+16. About JWT [*1*](http://cryto.net/~joepie91/blog/2016/06/13/stop-using-jwt-for-sessions/) [*2*](https://www.rdegges.com/2018/please-stop-using-local-storage/) [*3*](https://security.stackexchange.com/questions/179498/is-it-safe-to-store-a-jwt-in-sessionstorage#179507) [*4*](https://stackoverflow.com/questions/27067251/where-to-store-jwt-in-browser-how-to-protect-against-csrf#37396572)
