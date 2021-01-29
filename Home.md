@@ -43,3 +43,5 @@ Hi, all below is our personal recommendation, please read it if you have free ti
 15. [Speedment is a Stream ORM Java Toolkit and Runtime](https://github.com/speedment/speedment)
 
 16. About JWT [*1*](http://cryto.net/~joepie91/blog/2016/06/13/stop-using-jwt-for-sessions/) [*2*](https://www.rdegges.com/2018/please-stop-using-local-storage/) [*3*](https://security.stackexchange.com/questions/179498/is-it-safe-to-store-a-jwt-in-sessionstorage#179507) [*4*](https://stackoverflow.com/questions/27067251/where-to-store-jwt-in-browser-how-to-protect-against-csrf#37396572)
+
+17. [Introdcution Docker and Kubernetes](https://docs.google.com/presentation/d/12PwLyH5bMGlnAqhgG6lEmkPDzL92Xm9qRqXa7bY04xk/edit#slide=id.g4aac5c41f7_0_145)
