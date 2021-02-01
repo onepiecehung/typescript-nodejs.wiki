@@ -46,4 +46,4 @@ Hi, all below is our personal recommendation, please read it if you have free ti
 
 17. [Introdcution Docker and Kubernetes](https://docs.google.com/presentation/d/12PwLyH5bMGlnAqhgG6lEmkPDzL92Xm9qRqXa7bY04xk/edit#slide=id.g4aac5c41f7_0_145)
 
-18. [https://github.com/airbnb/javascript](https://github.com/airbnb/javascript)
+18. [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript)
