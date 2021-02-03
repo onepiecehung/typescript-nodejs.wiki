@@ -8,7 +8,8 @@
 Đây là branch chính của tất cả các repository → code ở trên branch này là code đã ở trạng thái Production-ready.
 Các developers không thể tự ý push code lên branch này, mà buộc phải thông qua Pull request từ cách branches khác.
 Branch sẽ được tự động build và test qua hệ thống Travis-CI (CI/CD) → nếu build và test failed thì developers cần có trách nhiệm khắc phục càng sớm càng tốt.
-Code trên branch master sẽ được release lên các server sit, uat, production qua cách đánh Tag tương ứng.
+Code trên branch master sẽ được release lên các server sit, uat, production, etc... qua cách đánh Tag tương ứng.
+[Tìm hiểu thêm về sit, uat, production, etc...](https://www.gratasoftware.com/what-is-each-server-for-development-test-uat-or-staging-demo-and-production/)
 ###  develop
 Đây là branch cho công việc phát triển code → code tại đây sẽ là xuất phát điểm cho tất cả các branch phát triển feature.
 Code trên branch develop cũng sẽ được tự động build và test.
