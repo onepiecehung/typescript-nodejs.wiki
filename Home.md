@@ -2,6 +2,8 @@ Welcome to our wiki!
 
 Hi, all below is our personal recommendation, please read it if you have free time
 
+### Beginner
+
 1. [Node.js Best Practices](https://github.com/goldbergyoni/nodebestpractices) 
 
 2. [Clean code](https://github.com/onepiecehung/typescript-nodejs/wiki/Clean-code)
@@ -50,6 +52,6 @@ Hi, all below is our personal recommendation, please read it if you have free ti
 
 
 ***
-Advanced:
+### Advanced:
 
-1. [https://github.com/danistefanovic/build-your-own-x](Build your own X)
+1. [Build your own X](https://github.com/danistefanovic/build-your-own-x)
