@@ -50,7 +50,7 @@ Cách đánh version trong dự án sẽ theo cách sau:
 ## Nguyên tắc viết commit message
 Bắt đầu message title ngắn gọn nhằm tóm tắt được mục đích commit
 > Ví dụ: CPS-123: Add shopping cart api
-* Trong đó CPS là tên project trong hệ thống quản lý task, và 123 là id của task.
+* Trong đó CPS là tên project trong hệ thống quản lý task, và 123 là id của task. (Thông thường sẽ được kết nối tới Jira, tham khảo: https://github.com/mongodb/mongo-tools)
 * Tiếp sau message title bằng một động từ ra lệnh mô tả hành động: Add, Drop, Fix, Refactor, Optimize, v.v…
 ### Các nguyên tắc để chuẩn hóa message title theo quy định
 * Bắt đầu bằng chữ viết hoa
