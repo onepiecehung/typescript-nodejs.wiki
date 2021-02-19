@@ -1,6 +1,7 @@
 # [Read in English](https://nvie.com/posts/a-successful-git-branching-model/) 
 
 ***
+Bài viết được copy từ nhiều nguồn và chỉ mang tính chất tham khảo (Reference only)
 
 
 # 1.Git branches
@@ -44,15 +45,16 @@ Ví dụ đối với version 1.0.0-alpha15_build_YYYYMMDD, khi apply hotfixes s
 
 ***
 
-# 3. Cách viết commit message trong git
+# 3. Cách viết commit message trong git 
+Có nhiều cách viết commit message, tùy vào mỗi dự án sẽ có mỗi cách viết khác nhau, cách hướng dẫn bên dưới đây chỉ mang tính chất THAM KHẢO, không phải là một quy chuẩn gì cả. 
 ### Tại sao cần một tiêu chuẩn chung về commit message
 * Đội ngũ kĩ thuật đạt hiệu quả tối đa trong giao tiếp
 * Giảm tối đa lỗi con người khi cùng làm việc chung trên một mã nguồn
 * Lưu giữ đầy đủ thông tin có thể tìm kiếm và kiểm chứng được trong hệ thống
 ## Nguyên tắc viết commit message
 Bắt đầu message title ngắn gọn nhằm tóm tắt được mục đích commit
-> Ví dụ: CPS-123: Add shopping cart api
-* Trong đó CPS là tên project trong hệ thống quản lý task, và 123 là id của task. (Thông thường sẽ được kết nối tới Jira, tham khảo: https://github.com/mongodb/mongo-tools)
+> Ví dụ: CPS-123: Add shopping cart API
+* Trong đó CPS là tên project trong hệ thống quản lý task, và 123 là id của task. (Thông thường sẽ được kết nối tới Jira, tham khảo: https://github.com/mongodb/mongo-tools) , `CPS-123` có thể là ID của task trên JIRA hoặc trên hệ thống quản lý task.
 * Tiếp sau message title bằng một động từ ra lệnh mô tả hành động: Add, Drop, Fix, Refactor, Optimize, v.v…
 ### Các nguyên tắc để chuẩn hóa message title theo quy định
 * Bắt đầu bằng chữ viết hoa
@@ -72,6 +74,29 @@ Bắt đầu message title ngắn gọn nhằm tóm tắt được mục đích 
 * Rephrase = Sửa đổi liên quan tài liệu trong source code. Ví dụ comment trong source code (TODO / FIXME / …)
 * Document = Sửa đổi liên quan đến tài liệu bên ngoài source code. Ví dụ thêm mô tả vào file README.md
 
+### Git Commit Messages (Tham khảo thêm - Reference more)
+
+* Use the present tense ("Add feature" not "Added feature")
+* Use the imperative mood ("Move cursor to..." not "Moves cursor to...")
+* Limit the first line to 72 characters or less
+* Reference issues and pull requests liberally after the first line
+* When only changing documentation, include `[ci skip]` in the commit title
+* Consider starting the commit message with an applicable emoji:
+    * :art: `:art:` when improving the format/structure of the code
+    * :racehorse: `:racehorse:` when improving performance
+    * :non-potable_water: `:non-potable_water:` when plugging memory leaks
+    * :memo: `:memo:` when writing docs
+    * :penguin: `:penguin:` when fixing something on Linux
+    * :apple: `:apple:` when fixing something on macOS
+    * :checkered_flag: `:checkered_flag:` when fixing something on Windows
+    * :bug: `:bug:` when fixing a bug
+    * :fire: `:fire:` when removing code or files
+    * :green_heart: `:green_heart:` when fixing the CI build
+    * :white_check_mark: `:white_check_mark:` when adding tests
+    * :lock: `:lock:` when dealing with security
+    * :arrow_up: `:arrow_up:` when upgrading dependencies
+    * :arrow_down: `:arrow_down:` when downgrading dependencies
+    * :shirt: `:shirt:` when removing linter warnings
 ***
 # 4. Nguyên Tắc Cơ Bản Khi Làm Việc Nhóm Với Git
 ### Luôn tạo branch mới
